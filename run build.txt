@@ -1,0 +1,1 @@
+docker stop userapi_container; docker rm userapi_container; docker build -t userapi:latest .; docker run -d -p 8080:8080 --name userapi_container userapi:latest
